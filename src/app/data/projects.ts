@@ -8,10 +8,23 @@ export type Project = {
   links: {
     live?: string;
     repo?: string;
+    design?: string;
   };
 };
 
 export const projects: Project[] = [
+  {
+    slug: "roomproof",
+    title: "RoomProof",
+    subtitle: "Research-led student accommodation discovery concept",
+    summary:
+      "A student housing concept shaped by survey, interview, and cultural-probe research into stale listings, hidden move-in costs, and trust gaps.",
+    stack: ["UX Research", "Figma", "Cultural Probe", "Journey Mapping", "Prototyping"],
+    featured: true,
+    links: {
+      design: "https://www.figma.com/design/yUZIq6DlZ9XnvJFY0hy6lQ/RoomProof?node-id=0-1&t=ykGPIIbo5EBSeXLF-0",
+    },
+  },
   {
     slug: "carepath-central",
     title: "CarePath Central",

@@ -8,6 +8,7 @@ import SkillsPage from "./pages/SkillsPage";
 import ContactPage from "./pages/ContactPage";
 import NotFoundPage from "./pages/NotFoundPage";
 import HomePage from "./pages/HomePage";
+import RoomProofPage from "./pages/RoomProofPage";
 
 export default function App() {
   const pathname = window.location.pathname;
@@ -29,6 +30,10 @@ export default function App() {
 
   if (pathname === "/projects/market") {
     return <MarketProjectPage />;
+  }
+
+  if (pathname === "/projects/roomproof") {
+    return <RoomProofPage />;
   }
 
   if (pathname === "/about") {

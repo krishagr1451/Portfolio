@@ -257,6 +257,10 @@ export default function HomePage() {
                     <a href={project.links.live} className="text-sm text-zinc-400 transition-colors hover:text-white">
                       Live version
                     </a>
+                  ) : project.links.design ? (
+                    <a href={project.links.design} target="_blank" rel="noopener noreferrer" className="text-sm text-zinc-400 transition-colors hover:text-white">
+                      Open Figma
+                    </a>
                   ) : (
                     <a href={project.links.repo ?? "/projects"} className="text-sm text-zinc-400 transition-colors hover:text-white">
                       Source / details

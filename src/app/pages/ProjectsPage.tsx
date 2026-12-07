@@ -112,6 +112,18 @@ export default function ProjectsPage() {
                       <ExternalLink className="h-4 w-4" />
                     </a>
                   ) : null}
+
+                  {project.links.design ? (
+                    <a
+                      href={project.links.design}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-2 rounded-lg border border-white/15 px-4 py-2 text-sm font-medium text-zinc-200 hover:border-cyan-500/50 hover:text-white transition-colors"
+                    >
+                      Figma Design
+                      <ExternalLink className="h-4 w-4" />
+                    </a>
+                  ) : null}
                 </div>
               </motion.article>
             ))}
