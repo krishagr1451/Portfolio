@@ -22,6 +22,7 @@ export const projects: Project[] = [
     stack: ["UX Research", "Figma", "Cultural Probe", "Journey Mapping", "Prototyping"],
     featured: true,
     links: {
+      live: "/roomproof/prototype",
       design: "https://www.figma.com/design/yUZIq6DlZ9XnvJFY0hy6lQ/RoomProof?node-id=0-1&t=ykGPIIbo5EBSeXLF-0",
     },
   },

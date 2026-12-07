@@ -9,6 +9,8 @@ import ContactPage from "./pages/ContactPage";
 import NotFoundPage from "./pages/NotFoundPage";
 import HomePage from "./pages/HomePage";
 import RoomProofPage from "./pages/RoomProofPage";
+import RoomProofPrototypePage from "./pages/RoomProofPrototypePage";
+import RoomProofUIKitPage from "./pages/RoomProofUIKitPage";
 
 export default function App() {
   const pathname = window.location.pathname;
@@ -34,6 +36,14 @@ export default function App() {
 
   if (pathname === "/projects/roomproof") {
     return <RoomProofPage />;
+  }
+
+  if (pathname === "/roomproof/prototype") {
+    return <RoomProofPrototypePage />;
+  }
+
+  if (pathname === "/roomproof/ui-kit") {
+    return <RoomProofUIKitPage />;
   }
 
   if (pathname === "/about") {

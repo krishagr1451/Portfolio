@@ -1,0 +1,31 @@
+:root {
+  --rp-canvas: #f5f7f6;
+  --rp-surface: #ffffff;
+  --rp-ink: #12221f;
+  --rp-muted: #63716d;
+  --rp-line: #dce5e1;
+  --rp-primary: #087f70;
+  --rp-primary-hover: #06685d;
+  --rp-accent: #e86f51;
+  --rp-highlight: #f2c66d;
+  --rp-success: #2e7d5b;
+  --rp-warning: #9a6410;
+  --rp-danger: #b5473b;
+  --rp-font-family: "DM Sans", sans-serif;
+  --rp-font-display: 3rem;
+  --rp-font-heading: 1.5rem;
+  --rp-font-body: 1rem;
+  --rp-font-caption: 0.8125rem;
+  --rp-space-1: 0.25rem;
+  --rp-space-2: 0.5rem;
+  --rp-space-3: 0.75rem;
+  --rp-space-4: 1rem;
+  --rp-space-6: 1.5rem;
+  --rp-space-8: 2rem;
+  --rp-space-12: 3rem;
+  --rp-radius-small: 0.5rem;
+  --rp-radius-medium: 0.875rem;
+  --rp-radius-large: 1.25rem;
+  --rp-radius-pill: 999px;
+  --rp-shadow-card: 0 12px 32px rgba(18, 34, 31, 0.08);
+}

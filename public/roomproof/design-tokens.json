@@ -1,0 +1,54 @@
+{
+  "$schema": "https://design-tokens.github.io/community-group/format/",
+  "name": "RoomProof UI Kit",
+  "version": "1.0.0",
+  "description": "Exportable design tokens for the RoomProof front-end prototype. Confirm and sync these values with the Figma variables before final handoff.",
+  "color": {
+    "canvas": { "$type": "color", "$value": "#F5F7F6" },
+    "surface": { "$type": "color", "$value": "#FFFFFF" },
+    "ink": { "$type": "color", "$value": "#12221F" },
+    "muted": { "$type": "color", "$value": "#63716D" },
+    "line": { "$type": "color", "$value": "#DCE5E1" },
+    "primary": { "$type": "color", "$value": "#087F70" },
+    "primaryHover": { "$type": "color", "$value": "#06685D" },
+    "accent": { "$type": "color", "$value": "#E86F51" },
+    "highlight": { "$type": "color", "$value": "#F2C66D" },
+    "success": { "$type": "color", "$value": "#2E7D5B" },
+    "warning": { "$type": "color", "$value": "#9A6410" },
+    "danger": { "$type": "color", "$value": "#B5473B" }
+  },
+  "typography": {
+    "fontFamily": { "$type": "fontFamily", "$value": "DM Sans, sans-serif" },
+    "display": { "$type": "dimension", "$value": "3rem" },
+    "heading": { "$type": "dimension", "$value": "1.5rem" },
+    "body": { "$type": "dimension", "$value": "1rem" },
+    "caption": { "$type": "dimension", "$value": "0.8125rem" }
+  },
+  "spacing": {
+    "1": { "$type": "dimension", "$value": "0.25rem" },
+    "2": { "$type": "dimension", "$value": "0.5rem" },
+    "3": { "$type": "dimension", "$value": "0.75rem" },
+    "4": { "$type": "dimension", "$value": "1rem" },
+    "6": { "$type": "dimension", "$value": "1.5rem" },
+    "8": { "$type": "dimension", "$value": "2rem" },
+    "12": { "$type": "dimension", "$value": "3rem" }
+  },
+  "radius": {
+    "small": { "$type": "dimension", "$value": "0.5rem" },
+    "medium": { "$type": "dimension", "$value": "0.875rem" },
+    "large": { "$type": "dimension", "$value": "1.25rem" },
+    "pill": { "$type": "dimension", "$value": "999px" }
+  },
+  "shadow": {
+    "card": {
+      "$type": "shadow",
+      "$value": {
+        "color": "#12221F14",
+        "offsetX": "0px",
+        "offsetY": "12px",
+        "blur": "32px",
+        "spread": "0px"
+      }
+    }
+  }
+}
